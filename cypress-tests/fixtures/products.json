@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "name": "Laptop Computer",
+    "description": "High-performance laptop for professionals",
+    "price": 999.99,
+    "category": "Electronics",
+    "sku": "ELEC-001",
+    "inStock": true,
+    "quantity": 50,
+    "imageUrl": "/images/laptop.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with precision tracking",
+    "price": 29.99,
+    "category": "Accessories",
+    "sku": "ACC-002",
+    "inStock": true,
+    "quantity": 200,
+    "imageUrl": "/images/mouse.jpg"
+  },
+  {
+    "id": "3",
+    "name": "USB-C Cable",
+    "description": "High-speed USB-C charging cable",
+    "price": 19.99,
+    "category": "Accessories",
+    "sku": "ACC-003",
+    "inStock": true,
+    "quantity": 150,
+    "imageUrl": "/images/cable.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Mechanical Keyboard",
+    "description": "RGB mechanical keyboard with cherry MX switches",
+    "price": 149.99,
+    "category": "Accessories",
+    "sku": "ACC-004",
+    "inStock": true,
+    "quantity": 75,
+    "imageUrl": "/images/keyboard.jpg"
+  },
+  {
+    "id": "5",
+    "name": "4K Monitor",
+    "description": "27-inch 4K UHD monitor with HDR support",
+    "price": 499.99,
+    "category": "Electronics",
+    "sku": "ELEC-005",
+    "inStock": false,
+    "quantity": 0,
+    "imageUrl": "/images/monitor.jpg"
+  }
+]
